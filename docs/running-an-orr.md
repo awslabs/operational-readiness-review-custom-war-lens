@@ -302,7 +302,7 @@ agent, attach ORR - Generative AI and Agents alongside the core lens and run it 
     ([Proactive Services](https://aws.amazon.com/premiumsupport/technology-and-programs/proactive-services/));
   - AWS Trusted Advisor and the AWS Well-Architected Agent preview, for automated Framework checks. As of
     2026-10-06 the agent's architecture reviews support only the Well-Architected Framework lens, so it does not
-    evaluate this custom lens ([Conducting architecture reviews](https://docs.aws.amazon.com/wellarchitected/latest/userguide/agent-architecture-reviews.html)).
+    evaluate this custom lens ([Conducting architecture reviews](https://docs.aws.amazon.com/wellarchitected/latest/userguide/optimization-architecture-reviews.html)).
 - **Who runs it.** The ORR is customer-run. AWS account teams or partners may facilitate it, but the lens never
   assumes they will. Completing it does not mean AWS has reviewed your workload.
 

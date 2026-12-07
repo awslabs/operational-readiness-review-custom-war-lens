@@ -36,7 +36,7 @@ improvement plans, links, partition notes, a readiness decision and generated ri
 ### Does the AWS Well-Architected Agent evaluate this lens?
 
 No. As of 2026-10-06 the agent's architecture reviews support only the Well-Architected Framework lens
-([Conducting architecture reviews](https://docs.aws.amazon.com/wellarchitected/latest/userguide/agent-architecture-reviews.html)).
+([Conducting architecture reviews](https://docs.aws.amazon.com/wellarchitected/latest/userguide/optimization-architecture-reviews.html)).
 Automated Framework checks complement an ORR; they do not replace the human evidence and judgment it needs.
 
 ### Is there a module for generative AI workloads?
