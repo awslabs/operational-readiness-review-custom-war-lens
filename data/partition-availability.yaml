@@ -1688,7 +1688,7 @@ entries:
   aws-us-gov: not available
   source: https://aws.amazon.com/about-aws/whats-new/2026/10/aws-well-architected-agent/
   notes: Preview accessed from US East (N. Virginia), US East (Ohio) and US West (Oregon); it onboards commercial-Region
-    workloads only, and its architecture reviews support only the Well-Architected Framework lens (https://docs.aws.amazon.com/wellarchitected/latest/userguide/agent-architecture-reviews.html).
+    workloads only, and its architecture reviews support only the Well-Architected Framework lens (https://docs.aws.amazon.com/wellarchitected/latest/userguide/optimization-architecture-reviews.html).
 - name: AWS::WellArchitected::Lens
   aliases:
   - AWS::WellArchitected::Lens
